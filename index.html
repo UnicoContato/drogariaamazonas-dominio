@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drogaria Amazonas & Dr. Vinícius</title>
+    <meta name="description" content="Drogaria Amazonas e Dr. Vinícius - Cuidando da sua saúde sempre.">
+    <meta property="og:title" content="Drogaria Amazonas e Dr. Vinícius">
+    <meta property="og:description" content="Cuidando da sua saúde e bem-estar com dedicação em nossas duas unidades.">
+    <meta property="og:image" content="https://drogariaamazonas.com.br/img/2.jpeg">
+    <meta property="og:url" content="https://drogariaamazonas.com.br">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#0033a0',
+                        },
+                        secondary: {
+                            DEFAULT: '#e3000f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <header id="header" class="fixed w-full z-50 transition-transform duration-300 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-primary">DROGARIA AMAZONAS</a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-900 hover:text-primary font-medium transition-colors">Início</a>
+                    <a href="#sobre" class="text-gray-900 hover:text-primary font-medium transition-colors">Sobre Nós</a>
+                    <a href="#servicos" class="text-gray-900 hover:text-primary font-medium transition-colors">Serviços</a>
+                    <a href="#galeria" class="text-gray-900 hover:text-primary font-medium transition-colors">Galeria</a>
+                    <a href="#contato" class="text-gray-900 hover:text-primary font-medium transition-colors">Contato</a>
+                </nav>
+                <div class="hidden md:flex">
+                    <a href="https://wa.me/553135912531" target="_blank" class="flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-5 py-2 rounded-full font-medium transition-colors shadow-lg shadow-green-500/30">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        Peça pelo WhatsApp
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-primary focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden glass-dark absolute w-full border-t border-white/20">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+                <a href="#inicio" class="block px-3 py-2 text-white font-medium hover:bg-primary/50 rounded-md">Início</a>
+                <a href="#sobre" class="block px-3 py-2 text-white font-medium hover:bg-primary/50 rounded-md">Sobre Nós</a>
+                <a href="#servicos" class="block px-3 py-2 text-white font-medium hover:bg-primary/50 rounded-md">Serviços</a>
+                <a href="#galeria" class="block px-3 py-2 text-white font-medium hover:bg-primary/50 rounded-md">Galeria</a>
+                <a href="#contato" class="block px-3 py-2 text-white font-medium hover:bg-primary/50 rounded-md">Contato</a>
+                <a href="https://wa.me/553135912531" target="_blank" class="block px-3 py-2 mt-4 bg-green-500 text-white font-medium rounded-md mx-4">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="img/2.jpeg" alt="Fachada da Drogaria Amazonas" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-4xl glass p-10 rounded-3xl animate-fade-in-up">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight">Drogaria Amazonas</h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light">Cuidando de você e da sua família, sempre!</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://wa.me/553135912531" target="_blank" class="inline-flex items-center justify-center gap-3 bg-secondary hover:bg-red-700 text-white px-8 py-4 rounded-full text-lg font-bold transition-transform hover:scale-105 shadow-lg shadow-red-600/40">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    WhatsApp Amazonas
+                </a>
+                <a href="https://wa.me/553194302531" target="_blank" class="inline-flex items-center justify-center gap-3 bg-secondary hover:bg-red-700 text-white px-8 py-4 rounded-full text-lg font-bold transition-transform hover:scale-105 shadow-lg shadow-red-600/40">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    WhatsApp Dr. Vinícius
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="py-24 bg-white relative">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-4xl font-bold text-primary mb-10">Nossa História</h2>
+            <div class="space-y-6 text-lg text-gray-600 leading-relaxed text-justify md:text-center glass-card p-10 rounded-2xl">
+                <p>
+                    A Drogaria Amazonas nasceu em 2009, fruto do sonho, da dedicação e do carinho de Anderson Andrade, que com muita força de vontade deu início a essa história. Desde o começo, o compromisso sempre foi cuidar das pessoas, oferecendo não apenas medicamentos, mas atenção, respeito e confiança a cada cliente. Ao longo dos anos, a drogaria cresceu e se fortaleceu, mantendo seus valores e sua essência.
+                </p>
+                <p>
+                    Em 2023, essa trajetória ganhou continuidade com Anderson Vinícius, que assumiu a responsabilidade com o mesmo amor e dedicação, trazendo organização, compromisso e paixão pelo que faz. Hoje, a Drogaria Amazonas segue firme, construída com trabalho, união e propósito: cuidar da saúde e do bem-estar de todos que passam por aqui. Representando a força que atravessa gerações.
+                </p>
+                <div class="h-px bg-gray-200 w-1/2 mx-auto my-8"></div>
+                <p>
+                    A Drogaria Dr. Vinícius nasceu da realização de um sonho de infância: ter o próprio comércio e poder cuidar das pessoas com dedicação e responsabilidade. Fundada em 2025 por Anderson Vinícius, que sempre teve um sonho grande, hoje se torna um sonho realizado. Mais do que um empreendimento, a drogaria representa anos de esforço, determinação e amor pelo que faz.
+                </p>
+                <p>
+                    Com valores construídos ao longo de sua trajetória e inspiração familiar, o compromisso é oferecer sempre um atendimento de qualidade, com respeito, atenção e carinho a cada cliente. Aqui, cuidar da saúde vai além dos medicamentos — é um propósito, é dedicação, é um sonho que se tornou realidade.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary">Nossos Serviços</h2>
+                <p class="mt-4 text-xl text-gray-600">Tudo o que você precisa em um só lugar</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <div class="glass-card p-10 rounded-2xl text-center hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <g fill="currentColor"> <path fill="none" d="M0 0H24V24H0z" /> <path d="M19 2v2h-2v3c1.657 0 3 1.343 3 3v11c0 .552-.448 1-1 1H5c-.552 0-1-.448-1-1V10c0-1.657 1.343-3 3-3V4H5V2h14zm-2 7H7c-.552 0-1 .448-1 1v10h12V10c0-.552-.448-1-1-1zm-4 2v2h2v2h-2.001L13 17h-2l-.001-2H9v-2h2v-2h2zm2-7H9v3h6V4z" /> </g> </svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Medicamentos</h3>
+                    <p class="text-gray-600">Ampla variedade de medicamentos éticos, genéricos e similares com os melhores preços.</p>
+                </div>
+
+                <div class="glass-card p-10 rounded-2xl text-center hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" fill="currentColor" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 442 442" xml:space="preserve"> <g> <path d="M231.5,50.5c0-5.79-4.71-10.5-10.5-10.5c-5.79,0-10.5,4.71-10.5,10.5S215.21,61,221,61C226.79,61,231.5,56.29,231.5,50.5z" /> <path d="M346,163.682h-60V122c0-5.522-4.478-10-10-10h-10V10c0-5.523-4.478-10-10-10h-70c-5.523,0-10,4.477-10,10v102h-10 c-5.523,0-10,4.478-10,10v41.682H96c-11.028,0-20,8.972-20,20V422c0,11.028,8.972,20,20,20h250c11.028,0,20-8.972,20-20V183.682 C366,172.653,357.028,163.682,346,163.682z M196,20h50v92h-50V20z M96,422V183.682h70c5.523,0,10-4.477,10-10V132h35v71.682h-85 c-5.523,0-10,4.478-10,10V392c0,5.522,4.477,10,10,10h190c5.522,0,10-4.478,10-10v-60.892c0-5.522-4.478-10-10-10s-10,4.478-10,10 V382H136V223.682h75V352c0,5.522,4.477,10,10,10c5.523,0,10-4.478,10-10V223.682h75V297c0,5.522,4.478,10,10,10s10-4.478,10-10 v-83.318c0-5.522-4.478-10-10-10h-85V132h35v41.682c0,5.523,4.478,10,10,10h70L346.002,422H96z" /> </g> </svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Perfumaria e Cosméticos</h3>
+                    <p class="text-gray-600">Linha completa de produtos de higiene pessoal, beleza e cuidados diários.</p>
+                </div>
+
+                <div class="glass-card p-10 rounded-2xl text-center hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="w-16 h-16 text-primary mx-auto mb-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="10" cy="6" r="4" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M19 2C19 2 21 3.2 21 6C21 8.8 19 10 19 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M17 4C17 4 18 4.6 18 6C18 7.4 17 8 17 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M17.9975 18C18 17.8358 18 17.669 18 17.5C18 15.0147 14.4183 13 10 13C5.58172 13 2 15.0147 2 17.5C2 19.9853 2 22 10 22C12.231 22 13.8398 21.8433 15 21.5634" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Atendimento Especializado</h3>
+                    <p class="text-gray-600">Equipe qualificada pronta para oferecer orientação farmacêutica e o melhor atendimento.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary">Nossa Estrutura</h2>
+                <p class="mt-4 text-xl text-gray-600">Conheça um pouco do nosso espaço</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/1.jpeg" alt="Interior da Loja" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/2.jpeg" alt="Fachada da Loja" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/3.jpeg" alt="Prateleiras e Perfumaria" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/4.jpeg" alt="Suplementos e Vitaminas" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/5.jpeg" alt="Entrada da Drogaria" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg group">
+                    <img src="img/6.jpeg" alt="Balcão de Atendimento" class="w-full h-64 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-primary">Contato e Localização</h2>
+                <p class="mt-4 text-xl text-gray-600">Visite nossas unidades</p>
+            </div>
+            
+            <div class="space-y-16">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="glass-card p-10 rounded-2xl flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">Drogaria Amazonas</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Razão Social:</span>
+                                <span>DROGARIA AMAZONAS LTDA</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">CNPJ:</span>
+                                <span>10.678.192/0001-43</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Endereço:</span>
+                                <span>Rua Mannesman, 65<br>Bairro Amazonas<br>Betim - MG<br>CEP: 32.685-050</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Telefone:</span>
+                                <span>(31) 3591-2531</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">E-mail:</span>
+                                <span class="break-all">DROGARIA.AMAZONAS@GMAIL.COM</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-lg h-[400px] glass-card p-2">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Rua+Mannesman,+65+-+Amazonas,+Betim+-+MG&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 0.75rem;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center lg:flex-row-reverse">
+                    <div class="glass-card p-10 rounded-2xl flex flex-col justify-center">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6 border-b border-gray-200 pb-4">Drogaria Dr. Vinícius</h3>
+                        <ul class="space-y-4 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Razão Social:</span>
+                                <span>DROGARIA DR. VINICIUS LTDA</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">CNPJ:</span>
+                                <span>56.927.143/0001-06</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Endereço:</span>
+                                <span>Rua Raul de Leone, 517 - Loja 01<br>Bairro Petrópolis<br>Betim - MG<br>CEP: 32.655-124</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">Telefone:</span>
+                                <span>(31) 9430-2531</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="font-semibold w-32">E-mail:</span>
+                                <span class="break-all">DROGARIADRVINICIUS@GMAIL.COM</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-lg h-[400px] glass-card p-2">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Rua+Raul+de+Leone,+517+-+Petrópolis,+Betim+-+MG&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; border-radius: 0.75rem;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row justify-between items-center text-sm gap-8">
+            <div class="flex flex-col md:flex-row gap-8 text-center md:text-left">
+                <div>
+                    <p class="font-bold text-lg mb-1">DROGARIA AMAZONAS LTDA</p>
+                    <p class="text-blue-200">CNPJ: 10.678.192/0001-43</p>
+                </div>
+                <div class="hidden md:block w-px bg-white/30"></div>
+                <div>
+                    <p class="font-bold text-lg mb-1">DROGARIA DR. VINICIUS LTDA</p>
+                    <p class="text-blue-200">CNPJ: 56.927.143/0001-06</p>
+                </div>
+            </div>
+            <div class="text-center lg:text-right">
+                <p class="text-blue-200 mb-2">© 2026 Todos os direitos reservados.</p>
+                <a href="#" id="open-modal" class="text-blue-200 hover:text-white transition-colors underline">Política de Privacidade</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" id="modal-overlay"></div>
+        <div class="relative glass bg-white/90 p-8 rounded-2xl shadow-2xl max-w-2xl w-full max-h-[80vh] overflow-y-auto">
+            <h2 class="text-2xl font-bold text-primary mb-4">Política de Privacidade</h2>
+            <div class="text-gray-700 space-y-4 text-sm">
+                <p>Esta Política de Privacidade descreve como a Drogaria Amazonas coleta, usa e protege as informações dos usuários do nosso site institucional.</p>
+                <p>Nosso site tem caráter exclusivamente informativo e institucional. Não coletamos dados pessoais de forma automática através de formulários de cadastro ou cookies de rastreamento avançado.</p>
+                <p>O único canal de comunicação disponibilizado é o redirecionamento para o aplicativo WhatsApp. Ao clicar no botão de contato, você estará sujeito aos termos de serviço e políticas de privacidade da plataforma WhatsApp (Meta).</p>
+                <p>Nenhuma informação trafegada via WhatsApp é armazenada nos servidores deste site.</p>
+                <p>Reservamo-nos o direito de atualizar esta política a qualquer momento. Quaisquer alterações serão publicadas nesta página.</p>
+            </div>
+            <div class="mt-8 text-right">
+                <button id="close-modal" class="bg-primary text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-800 transition-colors">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
